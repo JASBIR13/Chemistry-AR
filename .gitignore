@@ -1,0 +1,36 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ/Android Studio project files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Unity library generated files
+unityLibrary/build/
+unityLibrary/.gradle/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore release and debug APKs
+*.apk
+*.ap_
+*.aab
+
+# Ignore keystore files (security)
+*.jks
+*.keystore

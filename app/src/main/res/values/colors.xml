@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="purple_200">#E0BBFF</color> <!-- Soft lavender -->
+    <color name="purple_500">#9B5DE5</color> <!-- Modern purple -->
+    <color name="purple_700">#6930C3</color> <!-- Deep royal purple -->
+
+    <color name="teal_200">#A8E6CF</color> <!-- Soft pastel teal -->
+    <color name="teal_700">#00BFA6</color> <!-- Rich emerald teal -->
+
+    <!-- Neutral Colors -->
+    <color name="black">#1A1A1A</color> <!-- Deep charcoal -->
+    <color name="white">#FFFFFFFF</color> <!-- Pure white -->
+    <color name="gray">#B0B3C2</color> <!-- Muted gray -->
+    <color name="edit_text_bg">#F7F8FA</color> <!-- Gentle off-white -->
+
+    <!-- Accent Colors -->
+    <color name="peach">#FF8C7A</color> <!-- Warm peachy pink -->
+    <color name="blue_med">#4EA8DE</color> <!-- Soft yet vivid blue -->
+    <color name="light_blue_med">#A9D6E5</color> <!-- Calm light blue -->
+
+</resources>
